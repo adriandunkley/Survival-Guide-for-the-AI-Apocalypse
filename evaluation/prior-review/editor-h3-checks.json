@@ -1,0 +1,198 @@
+{
+  "reviewer": "independent-editor-h3",
+  "checked_at": "2026-12-03T04:42:22.413028+00:00",
+  "pages": [
+    {
+      "site": "adrian",
+      "name": "kill-my-startup",
+      "article": "/workspace/scratch/42b699105d48/Adrian-Dunkley/blog/kill-my-startup-skill.html",
+      "sha256": "457022b4d86d98b42ab91d158315ab5789491bfb3a5b655457d22b95dbb33f11",
+      "claim_count": 47,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/Adrian-Dunkley/blog/kill-my-startup-skill.html  91.8 (A)  slop 95 \u00b7 clarity 80 \u00b7 voice 97 \u00b7 1872 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.00\n    three-item lists per 1k words                        0.00\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              15%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      8%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.41\n    mean sentence length (words)                         11.8\n    13+ letter words per 1k words                        5.3\n    nominalisations per 1k words                         63.6\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            45.4\n    numbers and dates per 1k words                       11.2\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 91.8   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     95.1\n  mean clarity  80.0\n  mean voice    97.0\n",
+      "gate_exit": 1,
+      "gate_output": "FAIL blog/kill-my-startup-skill.html  (1 problem)\n   G5 review: no attestation at blog-review/kill-my-startup-skill.json (run the blog-editor agent)\n"
+    },
+    {
+      "site": "adrian",
+      "name": "chief-of-staff",
+      "article": "/workspace/scratch/42b699105d48/Adrian-Dunkley/blog/chief-of-staff-skill.html",
+      "sha256": "a009551349dffa7a209008f15d866ac0d406c536d172156c7af6043478b288a9",
+      "claim_count": 68,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/Adrian-Dunkley/blog/chief-of-staff-skill.html  93.4 (A)  slop 97 \u00b7 clarity 80 \u00b7 voice 100 \u00b7 1731 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.00\n    three-item lists per 1k words                        0.00\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              3%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      8%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.46\n    mean sentence length (words)                         13.2\n    13+ letter words per 1k words                        8.1\n    nominalisations per 1k words                         72.8\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            51.4\n    numbers and dates per 1k words                       13.3\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 93.4   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     96.8\n  mean clarity  80.0\n  mean voice    100.0\n",
+      "gate_exit": 1,
+      "gate_output": "FAIL blog/chief-of-staff-skill.html  (1 problem)\n   G5 review: no attestation at blog-review/chief-of-staff-skill.json (run the blog-editor agent)\n"
+    },
+    {
+      "site": "adrian",
+      "name": "anti-ai-apocalypse",
+      "article": "/workspace/scratch/42b699105d48/Adrian-Dunkley/blog/anti-ai-apocalypse-skill.html",
+      "sha256": "b140815a13e8364315ee2a41e63fa6599dc921c98cff885c5bf8b8b03adae06a",
+      "claim_count": 52,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/Adrian-Dunkley/blog/anti-ai-apocalypse-skill.html  91.4 (A)  slop 94 \u00b7 clarity 80 \u00b7 voice 97 \u00b7 1317 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.38\n    three-item lists per 1k words                        0.76\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              21%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      0%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.42\n    mean sentence length (words)                         13.4\n    13+ letter words per 1k words                        14.4\n    nominalisations per 1k words                         62.3\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            33.4\n    numbers and dates per 1k words                       15.9\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 91.4   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     94.4\n  mean clarity  80.0\n  mean voice    96.9\n",
+      "gate_exit": 1,
+      "gate_output": "FAIL blog/anti-ai-apocalypse-skill.html  (1 problem)\n   G5 review: no attestation at blog-review/anti-ai-apocalypse-skill.json (run the blog-editor agent)\n"
+    },
+    {
+      "site": "adrian",
+      "name": "caribbean-ai-alignment",
+      "article": "/workspace/scratch/42b699105d48/Adrian-Dunkley/blog/caribbean-ai-alignment-skill.html",
+      "sha256": "d12f10fd1aa823056ab36ecfe3f38f613e12de9d81e64afe89170bcc6f3462d7",
+      "claim_count": 56,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/Adrian-Dunkley/blog/caribbean-ai-alignment-skill.html  93.3 (A)  slop 98 \u00b7 clarity 80 \u00b7 voice 97 \u00b7 1640 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.91\n    three-item lists per 1k words                        0.00\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              21%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      10%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.49\n    mean sentence length (words)                         13.3\n    13+ letter words per 1k words                        15.2\n    nominalisations per 1k words                         64.0\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            33.5\n    numbers and dates per 1k words                       12.8\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 93.3   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     97.9\n  mean clarity  80.0\n  mean voice    97.1\n",
+      "gate_exit": 1,
+      "gate_output": "FAIL blog/caribbean-ai-alignment-skill.html  (1 problem)\n   G5 review: no attestation at blog-review/caribbean-ai-alignment-skill.json (run the blog-editor agent)\n"
+    },
+    {
+      "site": "boss",
+      "name": "kill-my-startup",
+      "article": "/workspace/scratch/42b699105d48/AI-Boss/articles/kill-my-startup-skill.html",
+      "sha256": "d130f5b07c6cc054b8db9a473426a495eb7f1159e2fedfb88723455c48b670b2",
+      "claim_count": 47,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/AI-Boss/articles/kill-my-startup-skill.html  91.6 (A)  slop 95 \u00b7 clarity 80 \u00b7 voice 97 \u00b7 1876 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.00\n    three-item lists per 1k words                        0.00\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              15%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      8%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.40\n    mean sentence length (words)                         11.8\n    13+ letter words per 1k words                        5.3\n    nominalisations per 1k words                         64.0\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            46.9\n    numbers and dates per 1k words                       11.2\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 91.6   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     94.9\n  mean clarity  80.0\n  mean voice    96.9\n"
+    },
+    {
+      "site": "boss",
+      "name": "chief-of-staff",
+      "article": "/workspace/scratch/42b699105d48/AI-Boss/articles/chief-of-staff-skill.html",
+      "sha256": "74e5a3bdd7c5fdbbfef87a3ed5481bb1fcf95e772ee0df8fd96557a2081189f6",
+      "claim_count": 68,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/AI-Boss/articles/chief-of-staff-skill.html  93.2 (A)  slop 96 \u00b7 clarity 80 \u00b7 voice 100 \u00b7 1737 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.00\n    three-item lists per 1k words                        0.00\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              3%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      8%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.45\n    mean sentence length (words)                         12.9\n    13+ letter words per 1k words                        7.5\n    nominalisations per 1k words                         73.7\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            52.4\n    numbers and dates per 1k words                       13.2\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 93.2   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     96.5\n  mean clarity  80.0\n  mean voice    100.0\n"
+    },
+    {
+      "site": "boss",
+      "name": "anti-ai-apocalypse",
+      "article": "/workspace/scratch/42b699105d48/AI-Boss/articles/anti-ai-apocalypse-skill.html",
+      "sha256": "b51162a16509b5c28abeb6871ba69fc4ceac4643bf11c1720cf16eeec84d8c17",
+      "claim_count": 52,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/AI-Boss/articles/anti-ai-apocalypse-skill.html  91.8 (A)  slop 94 \u00b7 clarity 80 \u00b7 voice 99 \u00b7 1313 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.38\n    three-item lists per 1k words                        0.76\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              22%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      0%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.42\n    mean sentence length (words)                         13.5\n    13+ letter words per 1k words                        13.7\n    nominalisations per 1k words                         59.4\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            34.3\n    numbers and dates per 1k words                       16.0\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 91.8   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     94.3\n  mean clarity  80.0\n  mean voice    98.6\n"
+    },
+    {
+      "site": "boss",
+      "name": "caribbean-ai-alignment",
+      "article": "/workspace/scratch/42b699105d48/AI-Boss/articles/caribbean-ai-alignment-skill.html",
+      "sha256": "9587a9d8ec3527e9db04b67f3c9b49a478d11dd04277c45ef7b89abe1a9faeed",
+      "claim_count": 56,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/AI-Boss/articles/caribbean-ai-alignment-skill.html  93.3 (A)  slop 98 \u00b7 clarity 80 \u00b7 voice 97 \u00b7 1637 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.92\n    three-item lists per 1k words                        0.00\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              21%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      10%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.49\n    mean sentence length (words)                         13.3\n    13+ letter words per 1k words                        14.7\n    nominalisations per 1k words                         64.8\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            33.6\n    numbers and dates per 1k words                       12.8\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 93.3   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     97.9\n  mean clarity  80.0\n  mean voice    97.3\n"
+    },
+    {
+      "site": "caia",
+      "name": "kill-my-startup",
+      "article": "/workspace/scratch/42b699105d48/Caribbean-AI-Association/public/articles/kill-my-startup-skill/index.html",
+      "sha256": "6f90cfbd81c12cdb6b9d1ed5d2a4ad7757cd8db0b254097ca739cfa2631f1a08",
+      "claim_count": 47,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/Caribbean-AI-Association/public/articles/kill-my-startup-skill/index.html  91.7 (A)  slop 95 \u00b7 clarity 80 \u00b7 voice 97 \u00b7 1880 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.00\n    three-item lists per 1k words                        0.00\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              15%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      8%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.41\n    mean sentence length (words)                         11.9\n    13+ letter words per 1k words                        5.3\n    nominalisations per 1k words                         64.9\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            45.7\n    numbers and dates per 1k words                       11.2\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 91.7   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     95.0\n  mean clarity  80.0\n  mean voice    96.8\n"
+    },
+    {
+      "site": "caia",
+      "name": "chief-of-staff",
+      "article": "/workspace/scratch/42b699105d48/Caribbean-AI-Association/public/articles/chief-of-staff-skill/index.html",
+      "sha256": "cdd3531328e03745bad98ab8199e1825af94f4e9f1a10b77a0695f0db39e3594",
+      "claim_count": 68,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/Caribbean-AI-Association/public/articles/chief-of-staff-skill/index.html  93.1 (A)  slop 96 \u00b7 clarity 80 \u00b7 voice 100 \u00b7 1740 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.00\n    three-item lists per 1k words                        0.00\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              3%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      8%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.44\n    mean sentence length (words)                         13.1\n    13+ letter words per 1k words                        7.5\n    nominalisations per 1k words                         73.6\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            52.9\n    numbers and dates per 1k words                       13.2\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 93.1   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     96.1\n  mean clarity  80.0\n  mean voice    100.0\n"
+    },
+    {
+      "site": "caia",
+      "name": "anti-ai-apocalypse",
+      "article": "/workspace/scratch/42b699105d48/Caribbean-AI-Association/public/articles/anti-ai-apocalypse-skill/index.html",
+      "sha256": "5ec18fdf1bc250d93ccd2b2a2d0bd225632d511c75800f8e16c8ad40006d9386",
+      "claim_count": 52,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/Caribbean-AI-Association/public/articles/anti-ai-apocalypse-skill/index.html  92.0 (A)  slop 94 \u00b7 clarity 80 \u00b7 voice 99 \u00b7 1329 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       0.38\n    three-item lists per 1k words                        0.75\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              21%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      0%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.42\n    mean sentence length (words)                         13.6\n    13+ letter words per 1k words                        14.3\n    nominalisations per 1k words                         59.4\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            34.6\n    numbers and dates per 1k words                       15.8\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 92.0   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     94.3\n  mean clarity  80.0\n  mean voice    99.2\n"
+    },
+    {
+      "site": "caia",
+      "name": "caribbean-ai-alignment",
+      "article": "/workspace/scratch/42b699105d48/Caribbean-AI-Association/public/articles/caribbean-ai-alignment-skill/index.html",
+      "sha256": "604fcd9e59b465be9401eb7f00325768c8f593f5622a722d650e95c55cfc2bdf",
+      "claim_count": 56,
+      "coverage_errors": [],
+      "native_decision_tables": 0,
+      "slop_exit": 0,
+      "slop_output": "============================================================\nScanned 1 file(s).\nERRORS: 0    WARNINGS: 0    STYLE: 0    PROSE: 0\n",
+      "score_exit": 0,
+      "score_output": "\n/workspace/scratch/42b699105d48/Caribbean-AI-Association/public/articles/caribbean-ai-alignment-skill/index.html  92.6 (A)  slop 97 \u00b7 clarity 80 \u00b7 voice 96 \u00b7 1644 words\n    checker ERROR findings                               0\n    checker WARN+STYLE per 1k words (slop)               0.00\n    banned vocabulary per 1k words                       1.22\n    three-item lists per 1k words                        0.00\n    '-ing' analysis tails per 1k words                   0.00\n    paragraphs ending on a short punch line              21%\n    two-sentence reframes ('This is not X. It is Y.') per 1k 0.00\n    participial clauses per 1k words                     0.00\n    bold-header list items per 1k words                  0.0\n    share of headings in Title Case                      10%\n    'despite these challenges' formulas per 1k           0.00\n    sentence-length variation (CV; human prose ~0.5+)    0.49\n    mean sentence length (words)                         13.4\n    13+ letter words per 1k words                        14.6\n    nominalisations per 1k words                         63.9\n    checker PROSE findings per 1k words                  0.00\n    people words per 1k words                            32.8\n    numbers and dates per 1k words                       12.8\n    US spellings per 1k words                            0.00\n\n============================================================\nScored 1 page(s); 0 too short to score.\nMean score 92.6   A: 1   B: 0   C: 0   D: 0   F: 0\n  mean slop     97.3\n  mean clarity  80.0\n  mean voice    95.8\n"
+    }
+  ],
+  "image_hash_errors": [],
+  "independent_arithmetic": {
+    "startup_charge": 4.0,
+    "startup_contribution": 46.0,
+    "startup_breakeven": 20.0,
+    "chief_available_hours": 22,
+    "chief_required_hours": [
+      30,
+      36
+    ],
+    "chief_gap": [
+      8,
+      14
+    ],
+    "apocalypse_score": 42.5,
+    "apocalypse_missing_understanding_coverage": 80,
+    "apocalypse_missing_understanding_bounds": [
+      0,
+      20.0
+    ],
+    "alignment_sum": 16,
+    "alignment_observed": 57.1,
+    "alignment_coverage": 87.5,
+    "alignment_bounds": [
+      50.0,
+      62.5
+    ]
+  }
+}

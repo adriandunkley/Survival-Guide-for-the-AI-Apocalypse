@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" role="img" aria-labelledby="title desc">
+  <title id="title">AI Apocalypse Meter: review evidence before relying on a result</title>
+  <desc id="desc">A conceptual review diagram. A defined task and supplied evidence lead to six dimension ratings. Missing evidence produces a coverage statement and possible range, with the headline score withheld. Complete evidence produces a score and profile. Both routes lead to a specific repair and fresh check. Critical findings take priority throughout.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#526171"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#152434}
+      .h{font-size:30px;font-weight:700}.t{font-size:22px;font-weight:700}.b{font-size:19px}.s{font-size:17px}
+      .line{stroke:#526171;stroke-width:3;fill:none;marker-end:url(#arrow)}
+      .box{fill:#fff;stroke:#9aa9b6;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1000" height="820" rx="24" fill="#f5f7fa"/>
+  <text x="48" y="56" class="h">AI Apocalypse Meter</text>
+  <text x="48" y="89" class="b">Review the evidence before relying on the result</text>
+  <rect x="255" y="125" width="490" height="100" rx="16" class="box"/>
+  <text x="500" y="164" text-anchor="middle" class="t">Define the task and scope</text>
+  <text x="500" y="195" text-anchor="middle" class="b">Use supplied or authorised evidence</text>
+  <path d="M500 225 V260" class="line"/>
+  <rect x="155" y="265" width="690" height="120" rx="16" class="box"/>
+  <text x="500" y="303" text-anchor="middle" class="t">Rate six dimensions with evidence</text>
+  <text x="500" y="337" text-anchor="middle" class="b">Evidence · Understanding · Ownership</text>
+  <text x="500" y="366" text-anchor="middle" class="b">Challenge · Goal · Downstream burden</text>
+  <path d="M350 385 V429 H260 V465" class="line"/>
+  <path d="M650 385 V429 H740 V465" class="line"/>
+  <text x="205" y="414" text-anchor="middle" class="s">Some evidence is unknown</text>
+  <text x="795" y="414" text-anchor="middle" class="s">All dimensions assessed</text>
+  <rect x="55" y="470" width="410" height="132" rx="16" fill="#fff8e9" stroke="#b7892b" stroke-width="2"/>
+  <text x="260" y="509" text-anchor="middle" class="t">Withhold the headline score</text>
+  <text x="260" y="541" text-anchor="middle" class="b">Show coverage and possible range</text>
+  <text x="260" y="574" text-anchor="middle" class="s">Name the missing check</text>
+  <rect x="535" y="470" width="410" height="132" rx="16" fill="#edf5ff" stroke="#4379b3" stroke-width="2"/>
+  <text x="740" y="509" text-anchor="middle" class="t">Show score and profile</text>
+  <text x="740" y="541" text-anchor="middle" class="b">Keep disputed rating ranges visible</text>
+  <text x="740" y="574" text-anchor="middle" class="s">Critical findings take priority</text>
+  <path d="M260 602 V643 H500 V674" class="line"/>
+  <path d="M740 602 V643 H500" fill="none" stroke="#526171" stroke-width="3"/>
+  <rect x="175" y="680" width="650" height="72" rx="16" class="box"/>
+  <text x="500" y="724" text-anchor="middle" class="t">Make one useful repair, then run a fresh check</text>
+  <text x="48" y="790" class="s">Conceptual method by Adrian Dunkley. Weights and bands await validation.</text>
+<!-- Edition: Adrian Dunkley; original method diagram by Adrian Dunkley. --></svg>

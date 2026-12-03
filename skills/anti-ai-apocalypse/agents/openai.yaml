@@ -1,0 +1,14 @@
+interface:
+  display_name: Anti-AI Apocalypse
+  short_description: Check AI work for evidence, drift and over-reliance
+  default_prompt: Use $anti-ai-apocalypse to audit this work and show the evidence
+    behind the meter.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

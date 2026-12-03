@@ -1,0 +1,35 @@
+test_100_seeded_monotonic_transitions (test_recovery.MeterVerification.test_100_seeded_monotonic_transitions) ... ok
+test_actual_cli_collection (test_recovery.MeterVerification.test_actual_cli_collection) ... ok
+test_actual_cli_failure_has_no_plausible_score (test_recovery.MeterVerification.test_actual_cli_failure_has_no_plausible_score) ... ok
+test_actual_cli_file_output (test_recovery.MeterVerification.test_actual_cli_file_output) ... ok
+test_actual_cli_stdin (test_recovery.MeterVerification.test_actual_cli_stdin) ... ok
+test_all_15625_complete_integer_profiles (test_recovery.MeterVerification.test_all_15625_complete_integer_profiles) ... ok
+test_all_unknown (test_recovery.MeterVerification.test_all_unknown) ... ok
+test_band_boundaries (test_recovery.MeterVerification.test_band_boundaries) ... ok
+test_benefits_do_not_reduce_score_or_clear_harm (test_recovery.MeterVerification.test_benefits_do_not_reduce_score_or_clear_harm) ... ok
+test_constructed_article_case (test_recovery.MeterVerification.test_constructed_article_case) ... ok
+test_critical_findings_override_good_score (test_recovery.MeterVerification.test_critical_findings_override_good_score) ... ok
+test_critical_findings_override_high_score (test_recovery.MeterVerification.test_critical_findings_override_high_score) ... ok
+test_disputed_interval_is_labelled (test_recovery.MeterVerification.test_disputed_interval_is_labelled) ... ok
+test_duplicate_and_nonfinite_json_rejected (test_recovery.MeterVerification.test_duplicate_and_nonfinite_json_rejected) ... ok
+test_duplicate_history_episode_rejected (test_recovery.MeterVerification.test_duplicate_history_episode_rejected) ... ok
+test_hash_is_order_independent_but_evidence_sensitive (test_recovery.MeterVerification.test_hash_is_order_independent_but_evidence_sensitive) ... ok
+test_history_known_fraction (test_recovery.MeterVerification.test_history_known_fraction) ... ok
+test_history_preserves_episode_scope_without_global_score (test_recovery.MeterVerification.test_history_preserves_episode_scope_without_global_score) ... ok
+test_history_totals_and_empty_selection_rejected (test_recovery.MeterVerification.test_history_totals_and_empty_selection_rejected) ... ok
+test_inappropriate_exclusions_rejected (test_recovery.MeterVerification.test_inappropriate_exclusions_rejected) ... ok
+test_interval_narrowing_stays_inside_old_bounds (test_recovery.MeterVerification.test_interval_narrowing_stays_inside_old_bounds) ... ok
+test_invalid_critical_record_rejected (test_recovery.MeterVerification.test_invalid_critical_record_rejected) ... ok
+test_invalid_rating_types_and_ranges (test_recovery.MeterVerification.test_invalid_rating_types_and_ranges) ... ok
+test_mechanical_exclusions_renormalise (test_recovery.MeterVerification.test_mechanical_exclusions_renormalise) ... ok
+test_missing_extra_dimension_and_empty_evidence (test_recovery.MeterVerification.test_missing_extra_dimension_and_empty_evidence) ... ok
+test_result_scope_is_snapshot (test_recovery.MeterVerification.test_result_scope_is_snapshot) ... ok
+test_severe_dimension_does_not_soften_stop (test_recovery.MeterVerification.test_severe_dimension_does_not_soften_stop) ... ok
+test_severe_single_dimension_not_averaged_away (test_recovery.MeterVerification.test_severe_single_dimension_not_averaged_away) ... ok
+test_unknown_fields_and_invalid_scope_rejected (test_recovery.MeterVerification.test_unknown_fields_and_invalid_scope_rejected) ... ok
+test_unknown_withholds_headline_and_reports_bounds (test_recovery.MeterVerification.test_unknown_withholds_headline_and_reports_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.722s
+
+OK

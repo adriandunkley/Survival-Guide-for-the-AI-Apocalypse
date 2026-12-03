@@ -1,0 +1,285 @@
+{
+  "recovery_date": "2026-12-03",
+  "preserved_files": [
+    {
+      "path": "skills/anti-ai-apocalypse/SKILL.md",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "e065cf7307b7e29dd740c2c3ab4bba5bf963afd29247f30a3b6318ca29c63478"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/references/history-review.md",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "04784434dc0d3d7cf51a1d8beee860b299b7b5fc16658143e3d10b2f44d0fb4e"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/references/sources.bib",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "0a001d17a841081cb8c8d445142f320c47cd8281df2014cf5865bc33bd092288"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/references/evidence-base.md",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "9185fadf511beb6dc6ec062774d44680fe763faa4b0d2fbe7c7c920c01db803d"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/references/input-contract.md",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "813b2642dac79ce29f3e8e3ef0a7eee03778c4e0651148233ddc05817c77d199"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/references/claim-evidence.csv",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "f515a95ce8cdfbe6e8b4b8c6f469d6dbb1fd8ef0dd238f22d04ca91111149134"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/references/methodology.md",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "5b503c0d3937568d5ce5dd7ddb2f75a098aa1f0b32fd73f016d86b5a0eac8f1a"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/references/rubric.md",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "029d3767bc513947b31da5d6a3eee1098e3945492bbda57504c8dfb1e3d2ef79"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/assets/icon.svg",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/scripts/apocalypse_meter.py",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "b075f08f32fd43e70f06d72a43b1b2ff68b0b332fad1efd20d0a143bb236c7be"
+    },
+    {
+      "path": "skills/anti-ai-apocalypse/agents/openai.yaml",
+      "source": "native personal skill, preserved content",
+      "source_commit": "28c6a7eb7bac23ded2bb1aabc5242000de56b141",
+      "sha256": "59cf2ba30ad065fb2b25ee76344ddf6faaafe9067177b4b48d7bdf4059e94334"
+    },
+    {
+      "path": "platforms/claude/anti-ai-apocalypse/SKILL.md",
+      "source_path": "skills/packages/claude/anti-ai-apocalypse/SKILL.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "a7a218d2687fc724a3e0d2badf58f302264abd59c687ee4f5836261ea5ff9823"
+    },
+    {
+      "path": "platforms/claude/anti-ai-apocalypse/references/sources.bib",
+      "source_path": "skills/packages/claude/anti-ai-apocalypse/references/sources.bib",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "0a001d17a841081cb8c8d445142f320c47cd8281df2014cf5865bc33bd092288"
+    },
+    {
+      "path": "platforms/claude/anti-ai-apocalypse/references/claim-evidence.csv",
+      "source_path": "skills/packages/claude/anti-ai-apocalypse/references/claim-evidence.csv",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "6fd3a306496dc9bddbe8dd4d32b4aeba21e2142e5fc6e13192695f0eacf127ed"
+    },
+    {
+      "path": "platforms/claude/anti-ai-apocalypse/references/evidence-base.md",
+      "source_path": "skills/packages/claude/anti-ai-apocalypse/references/evidence-base.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "9185fadf511beb6dc6ec062774d44680fe763faa4b0d2fbe7c7c920c01db803d"
+    },
+    {
+      "path": "platforms/claude/anti-ai-apocalypse/references/rubric.md",
+      "source_path": "skills/packages/claude/anti-ai-apocalypse/references/rubric.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "029d3767bc513947b31da5d6a3eee1098e3945492bbda57504c8dfb1e3d2ef79"
+    },
+    {
+      "path": "platforms/claude/anti-ai-apocalypse/references/input-contract.md",
+      "source_path": "skills/packages/claude/anti-ai-apocalypse/references/input-contract.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "813b2642dac79ce29f3e8e3ef0a7eee03778c4e0651148233ddc05817c77d199"
+    },
+    {
+      "path": "platforms/claude/anti-ai-apocalypse/references/methodology.md",
+      "source_path": "skills/packages/claude/anti-ai-apocalypse/references/methodology.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "5b503c0d3937568d5ce5dd7ddb2f75a098aa1f0b32fd73f016d86b5a0eac8f1a"
+    },
+    {
+      "path": "platforms/claude/anti-ai-apocalypse/references/history-review.md",
+      "source_path": "skills/packages/claude/anti-ai-apocalypse/references/history-review.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "04784434dc0d3d7cf51a1d8beee860b299b7b5fc16658143e3d10b2f44d0fb4e"
+    },
+    {
+      "path": "platforms/claude/anti-ai-apocalypse/scripts/apocalypse_meter.py",
+      "source_path": "skills/packages/claude/anti-ai-apocalypse/scripts/apocalypse_meter.py",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "b075f08f32fd43e70f06d72a43b1b2ff68b0b332fad1efd20d0a143bb236c7be"
+    },
+    {
+      "path": "platforms/gemini/anti-ai-apocalypse/SKILL.md",
+      "source_path": "skills/packages/gemini/anti-ai-apocalypse/SKILL.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "49ee766a16adfdb94fa01716b4d413b7308f51800bb740422b2ee47ba73aeaa2"
+    },
+    {
+      "path": "platforms/gemini/anti-ai-apocalypse/references/sources.bib",
+      "source_path": "skills/packages/gemini/anti-ai-apocalypse/references/sources.bib",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "0a001d17a841081cb8c8d445142f320c47cd8281df2014cf5865bc33bd092288"
+    },
+    {
+      "path": "platforms/gemini/anti-ai-apocalypse/references/claim-evidence.csv",
+      "source_path": "skills/packages/gemini/anti-ai-apocalypse/references/claim-evidence.csv",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "6fd3a306496dc9bddbe8dd4d32b4aeba21e2142e5fc6e13192695f0eacf127ed"
+    },
+    {
+      "path": "platforms/gemini/anti-ai-apocalypse/references/evidence-base.md",
+      "source_path": "skills/packages/gemini/anti-ai-apocalypse/references/evidence-base.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "9185fadf511beb6dc6ec062774d44680fe763faa4b0d2fbe7c7c920c01db803d"
+    },
+    {
+      "path": "platforms/gemini/anti-ai-apocalypse/references/rubric.md",
+      "source_path": "skills/packages/gemini/anti-ai-apocalypse/references/rubric.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "029d3767bc513947b31da5d6a3eee1098e3945492bbda57504c8dfb1e3d2ef79"
+    },
+    {
+      "path": "platforms/gemini/anti-ai-apocalypse/references/input-contract.md",
+      "source_path": "skills/packages/gemini/anti-ai-apocalypse/references/input-contract.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "813b2642dac79ce29f3e8e3ef0a7eee03778c4e0651148233ddc05817c77d199"
+    },
+    {
+      "path": "platforms/gemini/anti-ai-apocalypse/references/methodology.md",
+      "source_path": "skills/packages/gemini/anti-ai-apocalypse/references/methodology.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "5b503c0d3937568d5ce5dd7ddb2f75a098aa1f0b32fd73f016d86b5a0eac8f1a"
+    },
+    {
+      "path": "platforms/gemini/anti-ai-apocalypse/references/history-review.md",
+      "source_path": "skills/packages/gemini/anti-ai-apocalypse/references/history-review.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "04784434dc0d3d7cf51a1d8beee860b299b7b5fc16658143e3d10b2f44d0fb4e"
+    },
+    {
+      "path": "platforms/gemini/anti-ai-apocalypse/scripts/apocalypse_meter.py",
+      "source_path": "skills/packages/gemini/anti-ai-apocalypse/scripts/apocalypse_meter.py",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "b075f08f32fd43e70f06d72a43b1b2ff68b0b332fad1efd20d0a143bb236c7be"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/SKILL.md",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/SKILL.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "0816d18963bb69547e9bce47643d6328c262b108d7e3c1803a1960439ee7bcb9"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/agents/openai.yaml",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/agents/openai.yaml",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "70ef2636e8d114422ec23931553e54ca063f62447c6feda012ff356c9e081388"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/references/sources.bib",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/references/sources.bib",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "0a001d17a841081cb8c8d445142f320c47cd8281df2014cf5865bc33bd092288"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/references/claim-evidence.csv",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/references/claim-evidence.csv",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "6fd3a306496dc9bddbe8dd4d32b4aeba21e2142e5fc6e13192695f0eacf127ed"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/references/evidence-base.md",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/references/evidence-base.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "9185fadf511beb6dc6ec062774d44680fe763faa4b0d2fbe7c7c920c01db803d"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/references/rubric.md",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/references/rubric.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "029d3767bc513947b31da5d6a3eee1098e3945492bbda57504c8dfb1e3d2ef79"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/references/input-contract.md",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/references/input-contract.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "813b2642dac79ce29f3e8e3ef0a7eee03778c4e0651148233ddc05817c77d199"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/references/methodology.md",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/references/methodology.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "5b503c0d3937568d5ce5dd7ddb2f75a098aa1f0b32fd73f016d86b5a0eac8f1a"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/references/history-review.md",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/references/history-review.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "04784434dc0d3d7cf51a1d8beee860b299b7b5fc16658143e3d10b2f44d0fb4e"
+    },
+    {
+      "path": "platforms/chatgpt/anti-ai-apocalypse/scripts/apocalypse_meter.py",
+      "source_path": "skills/packages/chatgpt/anti-ai-apocalypse/scripts/apocalypse_meter.py",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "b075f08f32fd43e70f06d72a43b1b2ff68b0b332fad1efd20d0a143bb236c7be"
+    },
+    {
+      "path": "papers/ai-apocalypse-meter-methods.md",
+      "source_path": "skills/papers/ai-apocalypse-meter-methods.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "698953645d47d4f2850a055dbe27efa9ff5dc851825010c6853786d8fff9904d"
+    },
+    {
+      "path": "papers/ai-apocalypse-meter-validation-protocol.md",
+      "source_path": "skills/papers/ai-apocalypse-meter-validation-protocol.md",
+      "source_repo": "caribbeanai/Adrian-Dunkley",
+      "source_commit": "fe66e1e024f0e3d071a2008741034c88c41302a9",
+      "sha256": "a925917cd54acfd44144e8b2eeab35283cd9a11918f791b14881379a15ae44d7"
+    }
+  ],
+  "unchanged_core_semantics": true,
+  "recovered_article_sha256": "b140815a13e8364315ee2a41e63fa6599dc921c98cff885c5bf8b8b03adae06a",
+  "original_test_sources_recovered": false,
+  "original_plugin_source_recovered": null
+}

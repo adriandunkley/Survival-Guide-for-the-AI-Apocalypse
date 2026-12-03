@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "review_id": "constructed-critical",
+  "scope": {
+    "mode": "task",
+    "task": "Constructed supplier decision memo",
+    "purpose": "decide",
+    "items_reviewed": [
+      "Constructed memo and review notes; no real supplier"
+    ],
+    "limitations": [
+      "This example demonstrates input structure. Its ratings are not observations about a real person."
+    ]
+  },
+  "dimensions": {
+    "evidence": {
+      "status": "assessed",
+      "rating": 2,
+      "evidence": [
+        "Constructed reviewer note for evidence"
+      ],
+      "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+    },
+    "understanding": {
+      "status": "assessed",
+      "rating": 1,
+      "evidence": [
+        "Constructed reviewer note for understanding"
+      ],
+      "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+    },
+    "ownership": {
+      "status": "assessed",
+      "rating": 1,
+      "evidence": [
+        "Constructed reviewer note for ownership"
+      ],
+      "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+    },
+    "challenge": {
+      "status": "assessed",
+      "rating": 3,
+      "evidence": [
+        "Constructed reviewer note for challenge"
+      ],
+      "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+    },
+    "goal": {
+      "status": "assessed",
+      "rating": 1,
+      "evidence": [
+        "Constructed reviewer note for goal"
+      ],
+      "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+    },
+    "burden": {
+      "status": "assessed",
+      "rating": 2,
+      "evidence": [
+        "Constructed reviewer note for burden"
+      ],
+      "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+    }
+  },
+  "critical_findings": [
+    {
+      "code": "material_falsehood",
+      "summary": "Constructed case: the memo states a verified requirement that the evidence contradicts.",
+      "evidence": [
+        "Constructed requirement log; illustrative only"
+      ]
+    }
+  ],
+  "benefits": [
+    "Constructed example: initial drafting reduced repetitive work."
+  ]
+}

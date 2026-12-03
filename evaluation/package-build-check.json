@@ -1,0 +1,23 @@
+{
+  "checked_date": "2026-12-03",
+  "status": "PASS",
+  "method": "Executed tools/package_skill.py separately for claude, gemini and chatgpt; opened each ZIP, checked CRC, and required a skill-root SKILL.md.",
+  "archives": [
+    {
+      "name": "anti-ai-apocalypse-chatgpt.zip",
+      "files": 10,
+      "crc_error": null
+    },
+    {
+      "name": "anti-ai-apocalypse-claude.zip",
+      "files": 9,
+      "crc_error": null
+    },
+    {
+      "name": "anti-ai-apocalypse-gemini.zip",
+      "files": 9,
+      "crc_error": null
+    }
+  ],
+  "host_installation_or_execution_tested": false
+}

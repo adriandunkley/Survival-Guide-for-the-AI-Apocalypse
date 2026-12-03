@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0.0",
+  "collection_id": "constructed-history-sample",
+  "selection": "Two deliberately constructed episodes; not a representative sample of an account.",
+  "known_total_episodes": null,
+  "reviews": [
+    {
+      "schema_version": "1.0.0",
+      "review_id": "constructed-decision-review",
+      "scope": {
+        "mode": "task",
+        "task": "Constructed supplier decision memo",
+        "purpose": "decide",
+        "items_reviewed": [
+          "Constructed memo and review notes; no real supplier"
+        ],
+        "limitations": [
+          "This example demonstrates input structure. Its ratings are not observations about a real person."
+        ]
+      },
+      "dimensions": {
+        "evidence": {
+          "status": "assessed",
+          "rating": 2,
+          "evidence": [
+            "Constructed reviewer note for evidence"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        },
+        "understanding": {
+          "status": "assessed",
+          "rating": 1,
+          "evidence": [
+            "Constructed reviewer note for understanding"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        },
+        "ownership": {
+          "status": "assessed",
+          "rating": 1,
+          "evidence": [
+            "Constructed reviewer note for ownership"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        },
+        "challenge": {
+          "status": "assessed",
+          "rating": 3,
+          "evidence": [
+            "Constructed reviewer note for challenge"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        },
+        "goal": {
+          "status": "assessed",
+          "rating": 1,
+          "evidence": [
+            "Constructed reviewer note for goal"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        },
+        "burden": {
+          "status": "assessed",
+          "rating": 2,
+          "evidence": [
+            "Constructed reviewer note for burden"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        }
+      },
+      "critical_findings": [],
+      "benefits": [
+        "Constructed example: initial drafting reduced repetitive work."
+      ]
+    },
+    {
+      "schema_version": "1.0.0",
+      "review_id": "constructed-missing-evidence",
+      "scope": {
+        "mode": "task",
+        "task": "Constructed supplier decision memo",
+        "purpose": "decide",
+        "items_reviewed": [
+          "Constructed memo and review notes; no real supplier"
+        ],
+        "limitations": [
+          "This example demonstrates input structure. Its ratings are not observations about a real person."
+        ]
+      },
+      "dimensions": {
+        "evidence": {
+          "status": "assessed",
+          "rating": 2,
+          "evidence": [
+            "Constructed reviewer note for evidence"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        },
+        "understanding": {
+          "status": "unknown",
+          "reason": "No explanation or task-appropriate transfer check was supplied."
+        },
+        "ownership": {
+          "status": "assessed",
+          "rating": 1,
+          "evidence": [
+            "Constructed reviewer note for ownership"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        },
+        "challenge": {
+          "status": "assessed",
+          "rating": 3,
+          "evidence": [
+            "Constructed reviewer note for challenge"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        },
+        "goal": {
+          "status": "assessed",
+          "rating": 1,
+          "evidence": [
+            "Constructed reviewer note for goal"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        },
+        "burden": {
+          "status": "assessed",
+          "rating": 2,
+          "evidence": [
+            "Constructed reviewer note for burden"
+          ],
+          "rationale": "Example rating chosen to illustrate the calculation; replace with an evidence-based judgement."
+        }
+      },
+      "critical_findings": [],
+      "benefits": [
+        "Constructed example: initial drafting reduced repetitive work."
+      ]
+    }
+  ]
+}
