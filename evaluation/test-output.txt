@@ -30,6 +30,6 @@ test_unknown_fields_and_invalid_scope_rejected (test_recovery.MeterVerification.
 test_unknown_withholds_headline_and_reports_bounds (test_recovery.MeterVerification.test_unknown_withholds_headline_and_reports_bounds) ... ok
 
 ----------------------------------------------------------------------
-Ran 30 tests in 0.722s
+Ran 30 tests in 0.786s
 
 OK

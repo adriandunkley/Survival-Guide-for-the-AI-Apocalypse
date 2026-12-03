@@ -1,13 +1,7 @@
 {
-  "size_bytes": 2294678,
-  "dimensions": [
-    2172,
-    724
-  ],
-  "sha256": "21b7d2b21de622f10d3af897647525bae408d394b85944a8cf9eb62bfe38c0b5",
-  "newly_generated_date": "2026-12-03",
-  "method": "built-in image_gen; copied unchanged",
-  "path": "assets/ai-apocalypse-survival-guide-banner.png",
+  "created_date": "2026-12-03",
+  "method": "Built-in image generation",
+  "author_credit": "Adrian Dunkley",
   "display_export": {
     "path": "assets/ai-apocalypse-survival-guide-banner.jpg",
     "format": "JPEG",
@@ -17,5 +11,12 @@
     "description": "Full-resolution display encoding of the generated PNG; no cropping, composition or typography changes.",
     "sha256": "c9e4e8c271a5e10f0cf3ae83a4f35f72bd584d2473d5459eb0c6a52da1365d1a",
     "bytes": 435506
-  }
+  },
+  "dimensions": [
+    2172,
+    724
+  ],
+  "sha256": "21b7d2b21de622f10d3af897647525bae408d394b85944a8cf9eb62bfe38c0b5",
+  "size_bytes": 2294678,
+  "newly_generated_date": "2026-12-03"
 }

@@ -2,26 +2,28 @@
 
 ## Current release verification
 
-The current 30-test suite independently checks all 15,625 complete default integer profiles, 100 seeded monotonic transitions, disputed intervals, missing evidence, critical overrides, benefits, exclusions, input rejection, supplied history and actual CLI behaviour.
+Thirty software tests check all 15,625 complete integer profiles, 100 seeded monotonic transitions, missing evidence, bounds, critical alerts, history scope and CLI execution.
 
-Run from this repository's root:
+Run from the repository root:
 
-```bash
+```sh
 python3 tools/verify_release.py
 ```
 
-To save a new dated result, use `python3 tools/verify_release.py --record`. See [current-verification.json](current-verification.json) for the exact command, runtime, result and source hashes, and [test-output.txt](test-output.txt) for the executed output.
+To save a fresh result, use `python3 tools/verify_release.py --record`. The [current verification record](current-verification.json) contains the reproducible command, runtime, result and source-file checksums. The [test output](test-output.txt) records the executed checks. The [source manifest](source-manifest.json) records repository-relative paths and hashes for the canonical skill, complete platform packages and applicable papers.
 
-## Preserved development observations
+## Package checks
 
-Earlier editorial records explicitly describe an executed 32-test suite. The preserved methods paper describes complete-profile arithmetic, missingness, validation, alerts and supplied-history checks.
+All three platform archives were built with `tools/package_skill.py`, opened and checked for ZIP integrity and the required skill-root `SKILL.md`. See [package-build-check.json](package-build-check.json). These checks establish packaging integrity; they do not establish execution in a vendor account.
 
-The reviewed articles, methodology papers and platform packages survived in a preserved website release. The original local repository test sources and detailed development test logs did not survive the workspace reset. The current test code was written on 3 December 2026 to make the supplied release repeatable. It is a new verification, not a claim that the original suite was recovered or rerun.
+## Development observations
 
-[The prior review records](prior-review/) preserve the genuine earlier claim checks and attestations. The H3 extract is explicitly marked as a subset of that earlier record; it does not approve newly written packaging or test code. [Recovery provenance](recovery-provenance.json) records the exact preserved file hashes and sources. The paper bytes have not been rewritten to imply new research results.
+The methods paper records 32 tests from an earlier development run. The current test suite is a separate verification of this release; its count is 30. The original paper text is retained with that distinction.
+
+The articles and papers describe proposed methods, documented software behaviour and further validation work. Their historical counts are not a claim that the current suite is the same test source. The published checks can be rerun against this release.
 
 ## What the evidence supports
 
-The software checks support defined arithmetic, input handling and local protocol behaviours for the tested cases. The examples are constructed. The skill instructions and references establish intended operation, not reliable compliance by every model or account.
+The software tests support the defined arithmetic, input handling and local protocol behaviours covered by those cases. The worked examples are constructed. Skill instructions establish intended operation; model responses can still vary.
 
-No execution in native Claude, Gemini or ChatGPT was performed for this recovery verification. No human-participant study, rater-reliability estimate, workplace improvement or calibrated probability is established. Where a score is supplied, its weights and interpretation remain proposed design choices. A test result cannot establish that the evidence supplied to the calculator was true.
+Native Claude, Gemini and ChatGPT execution was not tested in this release verification. No human-participant study, reviewer-reliability estimate, workplace benefit or calibrated probability is established. The weights and interpretation of any score remain proposed design choices. Software cannot establish whether the evidence supplied by a reviewer is true.

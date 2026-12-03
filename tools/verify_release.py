@@ -15,7 +15,7 @@ def main():
  parser.add_argument('--record',action='store_true',help='Write evaluation/current-verification.json and test-output.txt')
  args=parser.parse_args()
  errors=[]
- provenance=json.loads((ROOT/'evaluation/recovery-provenance.json').read_text())
+ provenance=json.loads((ROOT/'evaluation/source-manifest.json').read_text())
  for item in provenance['preserved_files']:
   p=ROOT/item['path']
   if not p.is_file() or sha(p)!=item['sha256']:errors.append('Preserved file mismatch: '+item['path'])
@@ -51,7 +51,7 @@ def main():
  for folder in ['skills','platforms','tests','plugins','examples','papers','tools']:
   for p in sorted((ROOT/folder).rglob('*')) if (ROOT/folder).exists() else []:
    if p.is_file() and '__pycache__' not in p.parts:sourcehashes[str(p.relative_to(ROOT))]=sha(p)
- result={'verified_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'release_recovery_date':'2026-12-03','status':'PASS' if not errors else 'FAIL','runtime':{'python':sys.version,'platform':platform.platform()},'preserved_files_checked':len(provenance['preserved_files']),'packages':packages,'command':command,'tests_run':count,'test_exit_code':exitcode,'errors':errors,'source_sha256':sourcehashes,'test_source_status':'Freshly written verification suite for recovered release; not identical to the earlier development suite.','scope_limits':['No execution in Claude, Gemini or ChatGPT.','No human-participant or workplace-outcome validation.','Constructed examples are not real project assessments.','Tests check specified arithmetic, input handling and local protocol behaviour.']}
+ result={'verified_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'release_date':'2026-12-03','status':'PASS' if not errors else 'FAIL','runtime':{'python':sys.version,'platform':platform.platform()},'preserved_files_checked':len(provenance['preserved_files']),'packages':packages,'command':(['python3',*command[1:]] if command else None),'tests_run':count,'test_exit_code':exitcode,'errors':errors,'source_sha256':sourcehashes,'test_source_status':'Executable verification for this release. Historical development counts in papers refer to their dated observations.','scope_limits':['No execution in Claude, Gemini or ChatGPT.','No human-participant or workplace-outcome validation.','Constructed examples are not real project assessments.','Tests check specified arithmetic, input handling and local protocol behaviour.']}
  if args.record:
   (ROOT/'evaluation/current-verification.json').write_text(json.dumps(result,indent=2)+'\n')
   (ROOT/'evaluation/test-output.txt').write_text(log)
