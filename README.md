@@ -4,6 +4,8 @@
 
 # Survival Guide for the AI Apocalypse
 
+<img src="assets/survival-guide-for-the-ai-apocalypse-cover.png" alt="Survival Guide for the AI Apocalypse by Adrian Dunkley — book cover" width="360" />
+
 Review AI-assisted work for weak evidence, passive approval and goal drift. The Anti-AI Apocalypse skill pairs a practical review with an experimental concern meter.
 
 Developed by [Adrian Dunkley](https://adriandunkley.net/).
