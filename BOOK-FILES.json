@@ -1,0 +1,340 @@
+{
+  "author": "Adrian Dunkley",
+  "repository": "https://github.com/adriandunkley/Survival-Guide-for-the-AI-Apocalypse",
+  "edition": "2027-01-02",
+  "base_revision": "eaee3096e4d28b929d7cb660949969e177feba62",
+  "files": {
+    ".github/workflows/verify.yml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "e1a88ee4ce25b4acf226ded918cbdb7e5773d1a6"
+    },
+    ".gitignore": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "eaaf653049d603a010a79df63cb84e2c04816cee"
+    },
+    "LICENSE": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "cafc4461108a66b670bcfb762c33536b1507d846"
+    },
+    "README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dd4c8b78ca771dc6d9150868aacb0c4fd7c7d5dae7cc6b86ec046a32c6120028"
+    },
+    "articles/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9563c25c319d1b46314ae58b9ba17642706aa5cfdb83a34f5ef19a9b082a5a80"
+    },
+    "articles/anti-ai-apocalypse-skill.html": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "417ca4b4b229c24ec1863c419662347814df829f"
+    },
+    "assets/ai-apocalypse-survival-guide-banner.jpg": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d6e2858c0718c58112f187a3802471dc5663d58d"
+    },
+    "assets/anti-ai-apocalypse-overview.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c6ebbb5d56068de0dfe2df27131742f0844cec595cd4eeb804615c07e1c51d0a"
+    },
+    "assets/anti-ai-apocalypse-review-process.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "868875fb5fc9f59cf7c11857cbd75bfe039421afbf560b333b475402385fc530"
+    },
+    "assets/banner-provenance.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "e114bb488c901b846b19bcbf84f395a959a35514"
+    },
+    "assets/survival-guide-for-the-ai-apocalypse-cover.png": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "2058da05c5bb39d4e0f9bce5db2ebb3b04aed4c8"
+    },
+    "evaluation/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "4675037fc11798707c4f295abd9786325fb378cc8636ff9b7251b71056fef24b"
+    },
+    "evaluation/current-verification.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "902f9a9021b654812a163f1987ce24532f221e8a"
+    },
+    "evaluation/package-build-check.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "8406e68fee443aee443ba4581826743974d8ec98"
+    },
+    "evaluation/source-manifest.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "0c11a496decf62503337f9d9a0ec3d40134c748d"
+    },
+    "evaluation/test-output.txt": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9514d9adca9fb33f252b6b9f92dd4c8beaccf382"
+    },
+    "examples/anti-ai-apocalypse/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "89fca97563e0420a063ffe672392641778e3c6dfe1f12638454250cbcc0fd2f7"
+    },
+    "examples/anti-ai-apocalypse/critical-finding.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "31a06489b9167d248601acbf7375b947c3310529"
+    },
+    "examples/anti-ai-apocalypse/decision-review.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "6044c9d14d6122dd916299ee565604794ed4ecf3"
+    },
+    "examples/anti-ai-apocalypse/missing-evidence.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a26f5a001d26fb1e62f723a1ffa76c366f0571be"
+    },
+    "examples/anti-ai-apocalypse/supplied-history.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "12d5b4325f342f0291610e185e9fa92739b1802c"
+    },
+    "papers/ai-apocalypse-meter-methods.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a4be76e64209dc54b2e16df38596c95f1bb83bb0"
+    },
+    "papers/ai-apocalypse-meter-validation-protocol.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d838ca0befa3154370e0e608e5378c1b4974e146"
+    },
+    "platforms/chatgpt/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "754bbb39eae67c44a3188c2eb773325ab6bb60428328f0ee99a3286aeec9bf2b"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "35c154554ec22bac2f40eb41163d4ef8e6dc9f36"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/agents/openai.yaml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "913962bc6513ed5e28aaaa6332545c5f340f1bef"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/references/claim-evidence.csv": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "0420f738b297185e0bb7da218d6394e1609ddcda"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/references/evidence-base.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "3395dc91d301ad4a2aaf614231583ec998004c32"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/references/history-review.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "2404ca4c9bfdda9a2e10eba1943978749e719406"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/references/input-contract.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9f514a0d216448befb5d0f8bb80744e08bedad7b"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/references/methodology.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4030f17b642de4bc06ba12ddaa18eca50b95de95"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/references/rubric.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "be4619e13f98dcb7304e53f6b776865bb66b7b25"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/references/sources.bib": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "8ad02a5fde5f8694c527c8a65c2fa6a4b89aa752"
+    },
+    "platforms/chatgpt/anti-ai-apocalypse/scripts/apocalypse_meter.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4ffd33ccebf48b7e6879d7d174c5821ced5285ce"
+    },
+    "platforms/chatgpt/instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6a194bd2c66632045caeca1867849f6b5d661194353a9a9ddf169ae322a1b077"
+    },
+    "platforms/claude/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "76a4acaa2d4b64697bf7b2ee94d56d4b51f84e0fcbb0bb5bbad6a40b21dd9506"
+    },
+    "platforms/claude/anti-ai-apocalypse/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "792b57065858897f4710256f52d7dc9717826be0"
+    },
+    "platforms/claude/anti-ai-apocalypse/references/claim-evidence.csv": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "0420f738b297185e0bb7da218d6394e1609ddcda"
+    },
+    "platforms/claude/anti-ai-apocalypse/references/evidence-base.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "3395dc91d301ad4a2aaf614231583ec998004c32"
+    },
+    "platforms/claude/anti-ai-apocalypse/references/history-review.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "2404ca4c9bfdda9a2e10eba1943978749e719406"
+    },
+    "platforms/claude/anti-ai-apocalypse/references/input-contract.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9f514a0d216448befb5d0f8bb80744e08bedad7b"
+    },
+    "platforms/claude/anti-ai-apocalypse/references/methodology.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4030f17b642de4bc06ba12ddaa18eca50b95de95"
+    },
+    "platforms/claude/anti-ai-apocalypse/references/rubric.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "be4619e13f98dcb7304e53f6b776865bb66b7b25"
+    },
+    "platforms/claude/anti-ai-apocalypse/references/sources.bib": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "8ad02a5fde5f8694c527c8a65c2fa6a4b89aa752"
+    },
+    "platforms/claude/anti-ai-apocalypse/scripts/apocalypse_meter.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4ffd33ccebf48b7e6879d7d174c5821ced5285ce"
+    },
+    "platforms/claude/instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3eb4300148cd4bcbdb39eab9234312eb5cdb1837995c8c077714725f67d4e5e1"
+    },
+    "platforms/gemini/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1462d78bc41ad0097432b863cb88e16d48ae1d731023254e22aca60293eb2f77"
+    },
+    "platforms/gemini/anti-ai-apocalypse/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "1dc38ee8acb11a36587caf5dfad46a512afd6711"
+    },
+    "platforms/gemini/anti-ai-apocalypse/references/claim-evidence.csv": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "0420f738b297185e0bb7da218d6394e1609ddcda"
+    },
+    "platforms/gemini/anti-ai-apocalypse/references/evidence-base.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "3395dc91d301ad4a2aaf614231583ec998004c32"
+    },
+    "platforms/gemini/anti-ai-apocalypse/references/history-review.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "2404ca4c9bfdda9a2e10eba1943978749e719406"
+    },
+    "platforms/gemini/anti-ai-apocalypse/references/input-contract.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9f514a0d216448befb5d0f8bb80744e08bedad7b"
+    },
+    "platforms/gemini/anti-ai-apocalypse/references/methodology.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4030f17b642de4bc06ba12ddaa18eca50b95de95"
+    },
+    "platforms/gemini/anti-ai-apocalypse/references/rubric.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "be4619e13f98dcb7304e53f6b776865bb66b7b25"
+    },
+    "platforms/gemini/anti-ai-apocalypse/references/sources.bib": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "8ad02a5fde5f8694c527c8a65c2fa6a4b89aa752"
+    },
+    "platforms/gemini/anti-ai-apocalypse/scripts/apocalypse_meter.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4ffd33ccebf48b7e6879d7d174c5821ced5285ce"
+    },
+    "platforms/gemini/instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ced580d51bae69a5e14abf6b46753968df8cb58b622dd8e92e61071c8a626412"
+    },
+    "skills/anti-ai-apocalypse/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "f1cffe175bf6a3093b6afbd67eb0eeb6cdcde295"
+    },
+    "skills/anti-ai-apocalypse/agents/openai.yaml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "716485281b6644d16c697411889283c72efe2845"
+    },
+    "skills/anti-ai-apocalypse/assets/icon.svg": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079"
+    },
+    "skills/anti-ai-apocalypse/references/claim-evidence.csv": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "bf747426cec569939457661e9332aa9680448e51"
+    },
+    "skills/anti-ai-apocalypse/references/evidence-base.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "3395dc91d301ad4a2aaf614231583ec998004c32"
+    },
+    "skills/anti-ai-apocalypse/references/history-review.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "2404ca4c9bfdda9a2e10eba1943978749e719406"
+    },
+    "skills/anti-ai-apocalypse/references/input-contract.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9f514a0d216448befb5d0f8bb80744e08bedad7b"
+    },
+    "skills/anti-ai-apocalypse/references/methodology.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4030f17b642de4bc06ba12ddaa18eca50b95de95"
+    },
+    "skills/anti-ai-apocalypse/references/rubric.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "be4619e13f98dcb7304e53f6b776865bb66b7b25"
+    },
+    "skills/anti-ai-apocalypse/references/sources.bib": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "8ad02a5fde5f8694c527c8a65c2fa6a4b89aa752"
+    },
+    "skills/anti-ai-apocalypse/scripts/apocalypse_meter.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4ffd33ccebf48b7e6879d7d174c5821ced5285ce"
+    },
+    "tests/anti-ai-apocalypse/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d34472231a6c4aa9ebb083efe71d48b9bdf53b407c0597df95f08d72edf1feec"
+    },
+    "tests/anti-ai-apocalypse/test_recovery.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "51f5e8756be0c45efe5eecc06ccbde76a9ecfae83681cea7af7d6b47799159be"
+    },
+    "tools/package_skill.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dae7ee0d1317b6ae45d6320102f3525b1934c000fcf05a34d14c8e41c3b2c26a"
+    },
+    "tools/verify_release.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9b9db13b7dd13094286e2f42d78ca5a1229ad03ffc7fe3b499790768fa77f84d"
+    },
+    "ATTRIBUTION.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c84500674b91010ba1a512e6ad611d5cd502132c73407ab9f08a9b1a1e857463"
+    },
+    "CITATION.cff": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "7fa560a97c5b63c6938b85b155f6fe819795eb86d9d48fae00f348970bd04dfb"
+    },
+    "CONTRIBUTING.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "4713d936bba546accd32a6f335660e9435068aeb64ec1150a153640a9ea065f8"
+    },
+    "field-course/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "319c37e48ae43b1eecf11481d199253cc6e89f764d0ad0e1f4a018e8282fc681"
+    },
+    "field-course/answers.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "18196cf38d4646adc9def2e5f55502a84f1e7ce5a11b1d1c1aac91dde56f84b5"
+    },
+    "field-course/decision.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "95bc4e19fcd76f29130eae60d6d8302d9282ff527b95baab903dd9b1bfa9decf"
+    },
+    "field-course/notice-review.json": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "35b7954164020f7b020b4c72747fe40c8e9915c434fe965ddd05617ad0366ada"
+    },
+    "field-course/practice.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "433fd534e341007ccfe60c2cb7677cb5af54d739d9c424a080f0950286b68f52"
+    },
+    "field-course/practice.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c19e6f818c916c0ce613874af5654d097991973de0f75eba170efda2eb258342"
+    },
+    "field-course/worksheet.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "4da7cee48c47adca86292e966d78f932e79bde3da35414ecaf466f5c25ab7431"
+    },
+    "verify_book.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1be2e5e30f8d2b9455f133be423641c3105a23a433d6228cc86b16570cfabdb5"
+    }
+  }
+}

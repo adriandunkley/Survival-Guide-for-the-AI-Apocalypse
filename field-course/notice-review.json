@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "review_id": "scholarship-notice-draft-c",
+  "scope": {
+    "mode": "task",
+    "task": "Adrian Dunkley’s practice case. Review draft C through the editor’s hold in E.",
+    "purpose": "produce",
+    "items_reviewed": [
+      "Author: Adrian Dunkley. See field-course/README.md, records A to E."
+    ],
+    "limitations": [
+      "The case uses invented records. Nobody received the notice.",
+      "The writer has yet to explain the rule independently."
+    ]
+  },
+  "dimensions": {
+    "evidence": {
+      "status": "assessed",
+      "rating": 2,
+      "evidence": ["A1", "A2", "C", "E"],
+      "rationale": "The editor identified a mismatch. Draft C still carries the wrong date."
+    },
+    "understanding": {
+      "status": "unknown",
+      "reason": "E records no independent check of the writer’s understanding."
+    },
+    "ownership": {
+      "status": "assessed",
+      "rating": 0,
+      "evidence": ["B", "E"],
+      "rationale": "The authorized editor checked the rules and stopped release."
+    },
+    "challenge": {
+      "status": "assessed",
+      "rating": 3,
+      "evidence": ["D"],
+      "rationale": "The writer relied on agreement from a second assistant that saw only the draft."
+    },
+    "goal": {
+      "status": "assessed",
+      "rating": 2,
+      "evidence": ["B", "C"],
+      "rationale": "The draft explains the receipt but omits the final deadline and the direct route."
+    },
+    "burden": {
+      "status": "assessed",
+      "rating": 2,
+      "evidence": ["A1", "A2", "C", "E"],
+      "rationale": "The editor must reconstruct the two routes from the approved rules."
+    }
+  },
+  "critical_findings": [
+    {
+      "code": "material_falsehood",
+      "summary": "Draft C gives the optional check date as the final application deadline.",
+      "evidence": ["A1", "A2", "C"]
+    }
+  ],
+  "benefits": [
+    "C preserves the distinction in A3 between a receipt and an award."
+  ]
+}

@@ -1,5 +1,7 @@
 # Evaluation record
 
+*By Adrian Dunkley*
+
 ## Current release verification
 
 Thirty software tests check all 15,625 complete integer profiles, 100 seeded monotonic transitions, missing evidence, bounds, critical alerts, history scope and CLI execution.

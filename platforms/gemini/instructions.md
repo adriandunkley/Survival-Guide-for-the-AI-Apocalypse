@@ -21,7 +21,7 @@ State the task's purpose: learning, deciding, producing an output or mechanical 
 
 ## Inspect evidence before rating
 
-Read [the rubric](references/rubric.md) for anchors and exclusions. Build a small ledger with a location, observation, alternative explanation and proposed repair for each concern. Distinguish a documented defect from a check that may have happened elsewhere.
+Read [the rubric](anti-ai-apocalypse/references/rubric.md) for anchors and exclusions. Build a small ledger with a location, observation, alternative explanation and proposed repair for each concern. Distinguish a documented defect from a check that may have happened elsewhere.
 
 Review six dimensions:
 
@@ -36,9 +36,9 @@ Do not equate friendly wording with sycophancy, an explanation with successful l
 
 ## Calculate the meter
 
-Read [the method](references/methodology.md). Rate each dimension from 0 to 4 using cited evidence, or supply a bounded rating interval when evidence genuinely supports more than one anchor. Use `unknown` when the record is insufficient. Only understanding and challenge may be marked `not_applicable`, and only for a mechanical task with a written reason.
+Read [the method](anti-ai-apocalypse/references/methodology.md). Rate each dimension from 0 to 4 using cited evidence, or supply a bounded rating interval when evidence genuinely supports more than one anchor. Use `unknown` when the record is insufficient. Only understanding and challenge may be marked `not_applicable`, and only for a mechanical task with a written reason.
 
-Use `scripts/apocalypse_meter.py` when code execution is available. It accepts a local evidence JSON record and emits deterministic JSON. Follow [the input contract](references/input-contract.md). If code cannot run, show the equation and arithmetic and label it a manual calculation. Never claim to have run the script when you have not.
+Use `scripts/apocalypse_meter.py` when code execution is available. It accepts a local evidence JSON record and emits deterministic JSON. Follow [the input contract](anti-ai-apocalypse/references/input-contract.md). If code cannot run, show the equation and arithmetic and label it a manual calculation. Never claim to have run the script when you have not.
 
 The default weights are evidence 25, understanding 20, ownership 15, challenge 15, goal 10 and burden 15. A complete point-rated profile produces a 0–100 workflow concern index. Withhold the headline score if any active dimension is unknown; show evidence coverage and the possible range instead. A disputed interval produces a provisional midpoint and its full range. These are rubric bounds, not statistical confidence intervals.
 
@@ -61,11 +61,11 @@ Limit routine reviews to the few findings that can change the work. Expand on re
 
 ## Review a supplied history
 
-Read [the history protocol](references/history-review.md). Group messages into task episodes, deduplicate repeated exports and record the sampling rule. Assess current output separately from earlier superseded mistakes. Show episode-level findings and repeated mechanisms. Do not average unrelated tasks into a personal apocalypse score. Report the number reviewed and the known eligible total, or say that the total is unknown.
+Read [the history protocol](anti-ai-apocalypse/references/history-review.md). Group messages into task episodes, deduplicate repeated exports and record the sampling rule. Assess current output separately from earlier superseded mistakes. Show episode-level findings and repeated mechanisms. Do not average unrelated tasks into a personal apocalypse score. Report the number reviewed and the known eligible total, or say that the total is unknown.
 
 ## Use research honestly
 
-Consult [the evidence base](references/evidence-base.md) when explaining the method. Research motivates the checks; it does not validate this composite score. Distinguish peer-reviewed experiments, surveys, preprints, theory and standards. The companion methods paper and validation protocol contain proposed work, not a completed human study. Check current paper versions before quoting numerical results.
+Consult [the evidence base](anti-ai-apocalypse/references/evidence-base.md) when explaining the method. Research motivates the checks; it does not validate this composite score. Distinguish peer-reviewed experiments, surveys, preprints, theory and standards. The companion methods paper and validation protocol contain proposed work, not a completed human study. Check current paper versions before quoting numerical results.
 
 Use plain language and UK English. Remove vague filler while preserving material qualifications. Apply the same scrutiny to the assistant's review: cite evidence, expose uncertainty and allow the user to disagree with a rating.
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Author: Adrian Dunkley
 """Create a platform upload ZIP from the reviewed complete folder."""
 from pathlib import Path
 import argparse, zipfile

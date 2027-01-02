@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 860" role="img" aria-labelledby="title desc">
   <title id="title">AI Apocalypse Meter: review evidence before relying on a result</title>
   <desc id="desc">A conceptual review diagram. A defined task and supplied evidence lead to six dimension ratings. Missing evidence produces a coverage statement and possible range, with the headline score withheld. Complete evidence produces a score and profile. Both routes lead to a specific repair and fresh check. Critical findings take priority throughout.</desc>
   <defs>
@@ -10,7 +10,7 @@
       .box{fill:#fff;stroke:#9aa9b6;stroke-width:2}
     </style>
   </defs>
-  <rect width="1000" height="820" rx="24" fill="#f5f7fa"/>
+  <rect width="1000" height="860" rx="24" fill="#f5f7fa"/>
   <text x="48" y="56" class="h">AI Apocalypse Meter</text>
   <text x="48" y="89" class="b">Review the evidence before relying on the result</text>
   <rect x="255" y="125" width="490" height="100" rx="16" class="box"/>
@@ -38,4 +38,4 @@
   <rect x="175" y="680" width="650" height="72" rx="16" class="box"/>
   <text x="500" y="724" text-anchor="middle" class="t">Make one useful repair, then run a fresh check</text>
   <text x="48" y="790" class="s">Conceptual method by Adrian Dunkley. Weights and bands await validation.</text>
-<!-- Edition: Adrian Dunkley; original method diagram by Adrian Dunkley. --></svg>
+<!-- Edition: Adrian Dunkley; original method diagram by Adrian Dunkley. --><g opacity=".72"><rect x="0" y="820" width="1000" height="40" fill="#f7f8f6"/><text x="35.0" y="845.6" font-size="17.0" font-family="Arial, sans-serif" fill="#455960">Adrian Dunkley · github.com/adriandunkley/Survival-Guide-for-the-AI-Apocalypse</text></g></svg>

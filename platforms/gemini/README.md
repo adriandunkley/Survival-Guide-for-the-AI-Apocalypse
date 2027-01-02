@@ -8,3 +8,5 @@
 Use the complete package so the referenced evidence, templates and any local script remain available. Gemini's supported features depend on the account and current interface. These scripts do not need internet access. If execution is unavailable, run the Python command locally and provide its result.
 
 Source, checked 3 December 2026: [Google's official skills guide](https://support.google.com/gemini/answer/17094296). This package targets Skills; older Gemini Gems are not the required installation route.
+
+<!-- Author: Adrian Dunkley -->

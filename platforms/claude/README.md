@@ -10,3 +10,5 @@ Code execution and file creation must be enabled. Team and Enterprise administra
 The package preserves the same core method with Claude instructions. Installation does not grant additional access to private systems.
 
 Source, checked 3 December 2026: [Claude's official skills guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+<!-- Author: Adrian Dunkley -->

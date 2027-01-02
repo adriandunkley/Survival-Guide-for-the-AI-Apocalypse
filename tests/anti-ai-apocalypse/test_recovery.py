@@ -1,3 +1,4 @@
+# Author: Adrian Dunkley
 """Fresh release verification, 2026-12-03. Inputs are constructed, not human data."""
 from pathlib import Path
 import copy, importlib.util, itertools, json, random, subprocess, sys, tempfile, unittest

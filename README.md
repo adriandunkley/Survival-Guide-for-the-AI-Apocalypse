@@ -1,14 +1,18 @@
-<p align="center">
-  <img src="assets/ai-apocalypse-survival-guide-banner.jpg" alt="Folded-paper people checking a warning meter beside an AI system" width="100%" />
-</p>
+<p align="center"><img src="assets/survival-guide-for-the-ai-apocalypse-cover.png" alt="Survival Guide for the AI Apocalypse by Adrian Dunkley book cover" width="310" /></p>
 
 # Survival Guide for the AI Apocalypse
 
-<img src="assets/survival-guide-for-the-ai-apocalypse-cover.png" alt="Survival Guide for the AI Apocalypse by Adrian Dunkley — book cover" width="360" />
+By [Adrian Dunkley](https://adriandunkley.net/)
 
-Review AI-assisted work for weak evidence, passive approval and goal drift. The Anti-AI Apocalypse skill pairs a practical review with an experimental concern meter.
+## Table of contents
 
-Developed by [Adrian Dunkley](https://adriandunkley.net/).
+[Install a skill](#start-here) · [Review a task](#try-one-real-task) · [How the meter works](#how-the-method-works) · [Evidence and limits](#evidence-and-limits)
+
+### [Which deadline should a student trust?](field-course/README.md)
+
+An assistant turns an optional scholarship document check into a closing date. Trace the error through two AI replies and give the editor enough evidence to hold, correct or release the notice.
+
+[Worksheet](field-course/worksheet.md) · [Notebook](field-course/practice.ipynb) · [Python](field-course/practice.py) · [Worked answers](field-course/answers.md)
 
 The meter examines evidence, understanding, ownership, challenge, goal fidelity and downstream burden. It reports the observations, missing evidence and action required alongside any number.
 
@@ -85,3 +89,11 @@ The [evaluation record](evaluation/README.md) separates preserved development ob
 ## Licence
 
 [MIT](LICENSE). Referenced research and third-party quotations retain their original rights and attribution.
+
+<p align="center">
+  <img src="assets/ai-apocalypse-survival-guide-banner.jpg" alt="Folded-paper people checking a warning meter beside an AI system" width="100%" />
+</p>
+
+## Citation and editions
+
+[Cite this book](CITATION.cff) · [Attribution and integrity checks](ATTRIBUTION.md) · [DUNKLEY book directory](https://github.com/caribbeanai/The-AI-Playbook/blob/main/BOOKS.md)

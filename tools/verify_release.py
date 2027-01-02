@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Author: Adrian Dunkley
 """Verify preserved release bytes and execute the current software suite.
 
 This runner does not install a skill, call a model, or contact external services.
